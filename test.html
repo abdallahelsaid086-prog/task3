@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>codeAbdullah</title>
+   <link rel="stylesheet" href="tett.css">
+
+</head>
+
+<body>
+   <main class="container">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">
+         Night Mode
+      </button>
+      <h1>Welcome back</h1>
+      <p>Please login to your account.</p>
+      <form action="/login" method="post">
+         <input type="text" placeholder="username" name="username" required>
+         <input type="password" placeholder="password" name="password" required>
+         <button type="submit">Login</button>
+      </form>
+      <div class="footer">
+         don't have an account? <a href="/register">Register</a>
+      </div>
+   </main>
+   <script src="theme.js" defer></script>
+</body>
+
+</html>
